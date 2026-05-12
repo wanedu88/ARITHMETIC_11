@@ -1,0 +1,21 @@
+Start testing: May 12 13:22 대한민국 표준시
+----------------------------------------------------------
+1/1 Testing: ArithmeticTest
+1/1 Test: ArithmeticTest
+Command: "C:/DEV/Arithmetic_11/build/ArithmeticTest.exe"
+Directory: C:/DEV/Arithmetic_11/build
+"ArithmeticTest" start time: May 12 13:22 대한민국 표준시
+Output:
+----------------------------------------------------------
+testAddition passed
+All tests passed!
+libgcov profiling error:C:\DEV\Arithmetic_11\build\CMakeFiles\ArithmeticTest.dir\src\ArithmeticOperations.cpp.gcda:overwriting an existing profile data with a different checksum
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ArithmeticTest" end time: May 12 13:22 대한민국 표준시
+"ArithmeticTest" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 12 13:22 대한민국 표준시

@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/DEV/Arithmetic_11/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/Arithmetic.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Arithmetic.dir\\src\\main.cpp.obj -c C:\\DEV\\Arithmetic_11\\src\\main.cpp",
+  "file": "C:/DEV/Arithmetic_11/src/main.cpp",
+  "output": "CMakeFiles/Arithmetic.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/DEV/Arithmetic_11/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/Arithmetic.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\Arithmetic.dir\\src\\ArithmeticOperations.cpp.obj -c C:\\DEV\\Arithmetic_11\\src\\ArithmeticOperations.cpp",
+  "file": "C:/DEV/Arithmetic_11/src/ArithmeticOperations.cpp",
+  "output": "CMakeFiles/Arithmetic.dir/src/ArithmeticOperations.cpp.obj"
+},
+{
+  "directory": "C:/DEV/Arithmetic_11/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/ArithmeticTest.dir/includes_CXX.rsp -g -std=gnu++17 --coverage -o CMakeFiles\\ArithmeticTest.dir\\test\\ArithmeticOperationsTest.cpp.obj -c C:\\DEV\\Arithmetic_11\\test\\ArithmeticOperationsTest.cpp",
+  "file": "C:/DEV/Arithmetic_11/test/ArithmeticOperationsTest.cpp",
+  "output": "CMakeFiles/ArithmeticTest.dir/test/ArithmeticOperationsTest.cpp.obj"
+},
+{
+  "directory": "C:/DEV/Arithmetic_11/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/ArithmeticTest.dir/includes_CXX.rsp -g -std=gnu++17 --coverage -o CMakeFiles\\ArithmeticTest.dir\\src\\ArithmeticOperations.cpp.obj -c C:\\DEV\\Arithmetic_11\\src\\ArithmeticOperations.cpp",
+  "file": "C:/DEV/Arithmetic_11/src/ArithmeticOperations.cpp",
+  "output": "CMakeFiles/ArithmeticTest.dir/src/ArithmeticOperations.cpp.obj"
+}
+]
